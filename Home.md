@@ -76,6 +76,9 @@ namespace PolimorfismoPorParametro
 ```
 
 ## 4. Polimorfismo por herencia
+Podemos observar que la propiedad “Sueldo” de un “Empleado” adopta diversas formas o valores, de ahí su característica polimórfica, dependiendo de como se haya creado el objeto, ver operador “new”. De este modo si se trata de un “Empleado” su sueldo será de 100, para un “EmleadoContratado” será de 200 y para un “EmleadoPorHora” de 300 aunque el tipo de objeto es en todos los casos “Empleado”. Observemos como trabajan los modificadores “virtual 
+” y “override” siendo este último el causante de reemplazar o sobrescribir el código de la propiedad “Sueldo” definido en la clase base “Empleado”. 
+Cundo no se especifica el tipo de polimorfismo, se sobreentiende que estamos en presencia de uno por herencia. 
 ```csharp
 namespace PolimorfismoPorHerencia
 {
