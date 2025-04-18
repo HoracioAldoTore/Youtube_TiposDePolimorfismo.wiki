@@ -57,7 +57,7 @@ La coerción es forzar al tipo del parámetro de un método a aceptar otro tipo 
 ```
 
 ## 3. Polimorfismo por parámetro
-Podemos observar como las instancias de una misma clase, en este caso la clase “List”, toma dos formas, la primera una lista de enteros (“ints”) y la segunda una de cadena de caracteres (“strings”). Este polimorfismo paramétrico en OOP (Object Oriented Programming) es implementado mediante “Generics” en el lenguaje C#.
+Podemos observar como las instancias de una misma clase, en este caso la clase “List”, toma dos formas, la primera una lista de enteros (“ints”) y la segunda una de cadena de caracteres (“strings”). La primera nos permite implementar la “tablaDelDos” y la segunda una lista con los nombres de los “premiosNovelArgentinos”. Este polimorfismo paramétrico en OOP (Object Oriented Programming) es implementado mediante “Generics” en el lenguaje C#.
 ```csharp
 namespace PolimorfismoPorParametro
 {
