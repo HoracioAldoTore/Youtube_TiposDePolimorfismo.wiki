@@ -10,6 +10,8 @@ Código utilizado para el video publicado en youtube, que expone los 4 tipos de 
 4) **Herencia** (Inheritance)
 
 ## 1. Polimorfismo por sobrecarga
+Podemos observar dos formas del método “Sumar” según las respectivas firmas que posee, una recibe dos enteros y retorna su suma algebraica, la otra recibe dos strings y retorna su concatenación. Por este motivo si invocamos al método como sigue: Sumar(1, 3);  retorna un 4 pero si lo invocamos como: Sumar("Llora ", "la calecita"); retorna “Llora la calecita”.
+Para conseguir un polimorfismo por sobrecarga (overloading) los métodos deben llamarse igual y diferir en su firma en la cantidad o tipos de parámetro.
 ```csharp
 ﻿namespace PolimorfismoPorSobrecarga
 {
