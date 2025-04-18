@@ -33,7 +33,7 @@ Para conseguir un polimorfismo por sobrecarga (overloading) los métodos deben l
 ```
 
 ## 2. Polimorfismo por coerción
-La coerción es forzar al tipo del parámetro de un método a aceptar otro tipo distinto. Podemos observar cómo se pasa un “int” a un método llamado “MitadDe” que define un “double” en su firma, sin que esto arroje error alguno. EL valor es convertido implícitamente, ya que el conjunto de los “int” es un sub conjunto de los “double”. Aunque podemos hacerlo, no es necesario realizar una sobrecarga del método “MitadDe” para definir otro con una firma que reciba un “int”.
+La coerción es forzar al tipo del parámetro de un método a aceptar otro tipo distinto. Podemos observar cómo se pasa un “int” a un método llamado “MitadDe” que define un “double” en su firma, sin que esto arroje error alguno. Esto evidencia las dos formas que puede tomar el método, funcionando correctamente tanto para un “int” como para un “double”.EL valor es convertido implícitamente, ya que el conjunto de los “int” es un sub conjunto de los “double”. Aunque podemos hacerlo, no es necesario realizar una sobrecarga del método “MitadDe” para definir otro con una firma que reciba un “int”.
 ```csharp
 ﻿namespace PolimorfismoPorCoercion
 {
