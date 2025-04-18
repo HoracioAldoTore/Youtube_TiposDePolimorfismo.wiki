@@ -53,7 +53,7 @@ Código utilizado para el video publicado en youtube, que expone los 4 tipos de 
 }
 ```
 
-## 3. Polimorfismo por parametro
+## 3. Polimorfismo por parámetro
 ```csharp
 namespace PolimorfismoPorParametro
 {
