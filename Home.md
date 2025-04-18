@@ -9,6 +9,104 @@ Código utilizado para el video publicado en youtube, que expone los 4 tipos de 
 
 4) **Herencia** (Inheritance)
 
+## 1. Polimorfismo por sobrecarga
+```csharp
+﻿namespace PolimorfismoPorSobrecarga
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int suma = Sumar(1, 3);  //4
+            string conactena = Sumar("Llora ", "la calecita"); //Llora la calecita          
+        }
+
+        public static int Sumar(int a, int b)
+        { return a + b; }
+
+        public static string Sumar(string a, string b)
+        { return string.Concat(a, b); }
+    }
+}
+```
+
+## 2. Polimorfismo por coerción
+```csharp
+﻿namespace PolimorfismoPorCoercion
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 1;
+            double b = 2.2;
+
+            double mitad = MitadDe(a); //0.5
+            mitad = MitadDe(b); //1.1
+        }
+
+        static double MitadDe(double dato)
+        {
+            return dato / 2;
+        }
+    }
+}
+```
+
+## 3. Polimorfismo por parametro
+```csharp
+namespace PolimorfismoPorParametro
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            List<int> tablaDelDos = new List<int>();
+            tablaDelDos.Add(0);
+            tablaDelDos.Add(2);
+            tablaDelDos.Add(4);
+
+            List<string> premioNovelArgentinos = new List<string>();
+            premioNovelArgentinos.Add("Leloir");
+            premioNovelArgentinos.Add("Milstein");
+            premioNovelArgentinos.Add("Houssay");            
+        }
+    }
+}
+```
+
+## 4. Polimorfismo por herencia
+```csharp
+namespace PolimorfismoPorHerencia
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Emleado emleadoX;
+            emleadoX = new Emleado();           //Sueldo = 100
+            emleadoX = new EmleadoContratado(); //Sueldo = 200
+            emleadoX = new EmleadoPorHora();    //Sueldo = 300
+        }
+    }
+
+    class Emleado
+    {
+        public virtual int Sueldo { get; } = 100;
+    }
+
+    class EmleadoContratado : Emleado
+    {
+        public override int Sueldo { get; } = 200;      
+    }
+
+    class EmleadoPorHora : Emleado
+    {
+        public override int Sueldo { get; } = 300;
+    }
+}
+```
+
 ## Enlaces útiles:
 
 [Video publicado en youtube que explica Los 4 tipos de polimorfismo](https://youtu.be/dPLOs9jHioM)
